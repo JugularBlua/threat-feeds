@@ -1089,3 +1089,4 @@
 149.104.111.71 # AD: NemesIIS: Hosting di payload associato all'attività di sfruttamento di CVE-2026-142748
 149.104.111.81 # AD: NemesIIS: Hosting di payload associato all'attività di sfruttamento di CVE-2026-142748
 38.33.137.165  # AD: NemesIIS: Hosting di payload associato all'attività di sfruttamento di CVE-2026-142748
+78.210.216.180 # Added 2026-12-18 via IOC-check (AbuseIPDB: 32)
